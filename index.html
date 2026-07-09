@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APU Computing Degree Career Guide</title>
+  <style>
+    :root {
+      --ink: #18202a;
+      --muted: #5d6875;
+      --line: #d8dee6;
+      --paper: #f8fafc;
+      --white: #ffffff;
+      --teal: #0f766e;
+      --blue: #2563eb;
+      --amber: #b45309;
+      --rose: #be123c;
+      --green: #15803d;
+      --violet: #6d28d9;
+      --shadow: 0 18px 42px rgba(24, 32, 42, 0.11);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.5;
+    }
+
+    a { color: inherit; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 250, 252, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      font-weight: 800;
+    }
+
+    .mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background:
+        linear-gradient(135deg, #0f766e 0 45%, #f59e0b 45% 68%, #be123c 68%);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.45);
+      flex: 0 0 auto;
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .navlinks a, button, .chip, select {
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font: inherit;
+      text-decoration: none;
+    }
+
+    button, .chip, select { cursor: pointer; }
+    button:hover, .navlinks a:hover, .chip:hover { border-color: #a7b2c0; }
+    button.primary {
+      border-color: #123b63;
+      background: #123b63;
+      color: white;
+      font-weight: 750;
+    }
+
+    .hero {
+      background:
+        linear-gradient(130deg, rgba(18,59,99,0.92), rgba(15,118,110,0.84)),
+        url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      min-height: 520px;
+      display: grid;
+      align-items: end;
+      border-bottom: 1px solid rgba(24,32,42,0.12);
+    }
+
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      width: 100%;
+      padding: 74px 20px 52px;
+    }
+
+    .eyebrow {
+      font-weight: 800;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      color: #fde68a;
+    }
+
+    h1 {
+      font-size: clamp(2.15rem, 6vw, 5.4rem);
+      line-height: 0.98;
+      max-width: 980px;
+      margin: 12px 0 18px;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      max-width: 780px;
+      font-size: 1.09rem;
+      color: rgba(255,255,255,0.9);
+      margin: 0 0 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-actions a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .hero-actions a:first-child { background: white; color: #123b63; }
+    .hero-actions a:last-child { border: 1px solid rgba(255,255,255,0.55); color: white; }
+
+    main section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 34px 20px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: clamp(1.55rem, 3vw, 2.3rem);
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 640px;
+      color: var(--muted);
+      margin: 8px 0 0;
+    }
+
+    .insight-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--line);
+      background: var(--white);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .insight {
+      padding: 18px;
+      min-height: 126px;
+      border-right: 1px solid var(--line);
+    }
+
+    .insight:last-child { border-right: 0; }
+    .insight b { display: block; font-size: 1.4rem; margin-bottom: 6px; }
+    .insight span { color: var(--muted); font-size: 0.94rem; }
+
+    .quiz {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel-pad { padding: 18px; }
+
+    .question {
+      border-top: 1px solid var(--line);
+      padding: 16px 18px;
+    }
+
+    .question:first-child { border-top: 0; }
+    .question label {
+      display: block;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip.active {
+      background: #123b63;
+      color: white;
+      border-color: #123b63;
+    }
+
+    .recommendation {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .match-card {
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 8px;
+      padding: 16px;
+      min-height: 210px;
+    }
+
+    .match-card:first-child {
+      border-color: #0f766e;
+      box-shadow: inset 0 0 0 2px rgba(15,118,110,0.12);
+    }
+
+    .match-score {
+      height: 9px;
+      background: #e5e7eb;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 12px 0;
+    }
+
+    .match-score i {
+      display: block;
+      height: 100%;
+      background: linear-gradient(90deg, var(--teal), var(--blue));
+      width: var(--w);
+    }
+
+    .toolbar {
+      display: grid;
+      grid-template-columns: 1fr 220px 220px;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .search {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: var(--white);
+      border-radius: 8px;
+      padding: 11px 13px;
+      font: inherit;
+    }
+
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .program-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(24,32,42,0.07);
+      overflow: hidden;
+    }
+
+    .card-top {
+      padding: 16px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      gap: 10px;
+    }
+
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: white;
+    }
+
+    .badge.teal { background: var(--teal); }
+    .badge.blue { background: var(--blue); }
+    .badge.amber { background: var(--amber); }
+    .badge.rose { background: var(--rose); }
+    .badge.green { background: var(--green); }
+    .badge.violet { background: var(--violet); }
+
+    h3 {
+      margin: 0;
+      font-size: 1.16rem;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .verdict {
+      padding: 14px 16px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      border-bottom: 1px solid var(--line);
+      background: #fbfdff;
+    }
+
+    .metric b {
+      display: block;
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .metric strong {
+      font-size: 1.15rem;
+    }
+
+    .card-body {
+      padding: 16px;
+      display: grid;
+      gap: 13px;
+    }
+
+    .take {
+      border-left: 4px solid #123b63;
+      padding-left: 12px;
+      color: #283342;
+    }
+
+    .mini-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0;
+      font-weight: 850;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #2d3745;
+    }
+
+    .roles {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .role {
+      border: 1px solid var(--line);
+      background: #f7f9fb;
+      border-radius: 999px;
+      padding: 5px 8px;
+      font-size: 0.84rem;
+    }
+
+    .card-link {
+      justify-self: start;
+      font-weight: 850;
+      color: #123b63;
+      text-decoration: none;
+      border-bottom: 2px solid #f59e0b;
+    }
+
+    .matrix {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .matrix-col {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+    }
+
+    .matrix-col h3 { font-size: 1rem; margin-bottom: 8px; }
+    .matrix-col p { color: var(--muted); margin: 0 0 10px; font-size: 0.92rem; }
+
+    .sources {
+      background: #111827;
+      color: white;
+      margin-top: 22px;
+    }
+
+    .sources section { padding-top: 30px; padding-bottom: 30px; }
+    .sources a { color: #bfdbfe; }
+    .sources p, .sources li { color: rgba(255,255,255,0.78); }
+
+    @media (max-width: 920px) {
+      .insight-strip, .quiz, .recommendation, .matrix { grid-template-columns: 1fr 1fr; }
+      .toolbar { grid-template-columns: 1fr; }
+      .program-grid { grid-template-columns: 1fr; }
+      .section-head { display: block; }
+    }
+
+    @media (max-width: 620px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .navlinks { justify-content: flex-start; }
+      .hero { min-height: 540px; }
+      .insight-strip, .quiz, .recommendation, .matrix, .verdict { grid-template-columns: 1fr; }
+      .insight { border-right: 0; border-bottom: 1px solid var(--line); }
+      .insight:last-child { border-bottom: 0; }
+      main section { padding: 28px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Primary navigation">
+      <div class="brand"><span class="mark" aria-hidden="true"></span><span>APU Degree Reality Check</span></div>
+      <div class="navlinks">
+        <a href="#match">Find My Fit</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#outlook">5-Year Outlook</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">For students choosing between APU computing degrees</div>
+      <h1>Pick the degree that matches your work life, not just your favourite buzzword.</h1>
+      <p>This guide compares APU's IT, CS, cyber, cloud, AI, data, software, immersive media and game programmes through interest fit, syllabus relevance, job roles and a blunt employability read for the next five years.</p>
+      <div class="hero-actions">
+        <a href="#match">Start with interests</a>
+        <a href="#programmes">Read the brutal takes</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section aria-labelledby="quick-read">
+      <div class="section-head">
+        <div>
+          <h2 id="quick-read">Quick Read</h2>
+          <p>The safest options are not always the most exciting. The exciting options are not always employable unless your portfolio is strong.</p>
+        </div>
+      </div>
+      <div class="insight-strip">
+        <div class="insight"><b>Best default</b><span>Software Engineering or Computer Science if you are undecided but can handle coding and maths.</span></div>
+        <div class="insight"><b>Best growth</b><span>Data, AI and cyber have the strongest global demand signals, but entry-level competition is getting tougher.</span></div>
+        <div class="insight"><b>Best practical IT</b><span>Cloud Engineering beats generic IT if you want infrastructure, DevOps or platform work.</span></div>
+        <div class="insight"><b>Highest risk</b><span>Game, VR/AR and immersive media can work, but only with a portfolio that looks professional by Year 2.</span></div>
+      </div>
+    </section>
+
+    <section id="match" aria-labelledby="match-title">
+      <div class="section-head">
+        <div>
+          <h2 id="match-title">Find My Fit</h2>
+          <p>Choose what sounds most like you. The matcher ranks degrees by interest fit, not by marketing claims.</p>
+        </div>
+      </div>
+      <div class="quiz">
+        <form class="panel" id="quizForm">
+          <div class="question" data-q="interest">
+            <label>What work sounds least boring?</label>
+            <div class="chips">
+              <button type="button" class="chip active" data-value="build">Building apps</button>
+              <button type="button" class="chip" data-value="data">Finding patterns</button>
+              <button type="button" class="chip" data-value="secure">Breaking and defending systems</button>
+              <button type="button" class="chip" data-value="infra">Running cloud infrastructure</button>
+              <button type="button" class="chip" data-value="creative">Making interactive worlds</button>
+            </div>
+          </div>
+          <div class="question" data-q="math">
+            <label>Math tolerance</label>
+            <div class="chips">
+              <button type="button" class="chip active" data-value="high">Strong</button>
+              <button type="button" class="chip" data-value="mid">Okay</button>
+              <button type="button" class="chip" data-value="low">Please be kind</button>
+            </div>
+          </div>
+          <div class="question" data-q="style">
+            <label>Preferred working style</label>
+            <div class="chips">
+              <button type="button" class="chip active" data-value="deep">Deep technical problems</button>
+              <button type="button" class="chip" data-value="business">Business and users</button>
+              <button type="button" class="chip" data-value="hands">Hands-on labs</button>
+              <button type="button" class="chip" data-value="portfolio">Portfolio and visuals</button>
+            </div>
+          </div>
+        </form>
+        <div class="panel panel-pad">
+          <div class="recommendation" id="recommendations"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programmes" aria-labelledby="programmes-title">
+      <div class="section-head">
+        <div>
+          <h2 id="programmes-title">Programme Reality Checks</h2>
+          <p>Scores are advisory: 10 means strong alignment with current market demand and syllabus usefulness, not an easy degree.</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <input class="search" id="search" type="search" placeholder="Search programme, module, job role...">
+        <select id="areaFilter" aria-label="Filter by area">
+          <option value="all">All areas</option>
+          <option value="software">Software</option>
+          <option value="data-ai">Data and AI</option>
+          <option value="cyber">Cyber</option>
+          <option value="it-infra">IT and infrastructure</option>
+          <option value="business">Business tech</option>
+          <option value="creative">Creative tech</option>
+        </select>
+        <select id="sortBy" aria-label="Sort programmes">
+          <option value="employability">Sort by employability</option>
+          <option value="relevance">Sort by syllabus relevance</option>
+          <option value="risk">Sort by lowest risk</option>
+          <option value="name">Sort by name</option>
+        </select>
+      </div>
+      <div class="program-grid" id="programGrid"></div>
+    </section>
+
+    <section id="outlook" aria-labelledby="outlook-title">
+      <div class="section-head">
+        <div>
+          <h2 id="outlook-title">Employability: 2026 to 2031</h2>
+          <p>The next five years reward people who can combine a degree with proof: shipped projects, internships, cloud certs, security labs, data notebooks, or a serious creative portfolio.</p>
+        </div>
+      </div>
+      <div class="matrix">
+        <div class="matrix-col">
+          <h3>Very strong</h3>
+          <p>Cyber security, data science, AI engineering and software engineering have the clearest demand signals.</p>
+          <ul><li>Choose cyber if you like networks, risk and incident work.</li><li>Choose data/AI if you can tolerate statistics and constant tool changes.</li></ul>
+        </div>
+        <div class="matrix-col">
+          <h3>Strong but practical</h3>
+          <p>Cloud, DevOps, platform engineering and IT infrastructure should stay relevant as companies modernise systems.</p>
+          <ul><li>Cloud Engineering is more convincing than generic IT.</li><li>Certifications and labs matter a lot.</li></ul>
+        </div>
+        <div class="matrix-col">
+          <h3>Stable but crowded</h3>
+          <p>Generic IT, business systems and FinTech can lead to decent jobs, but the degree title alone will not differentiate you.</p>
+          <ul><li>Pair with ERP, analytics, security or product skills.</li><li>Avoid becoming only "the general IT person".</li></ul>
+        </div>
+        <div class="matrix-col">
+          <h3>Portfolio lottery</h3>
+          <p>Game, immersive media and VR/AR are real industries, but hiring is selective and portfolio-first.</p>
+          <ul><li>Do not choose them for vibes only.</li><li>Ship playable builds, reels or XR demos early.</li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sources">
+    <section>
+      <h2>Sources and Assumptions</h2>
+      <p>Programme module summaries are based on the linked APU programme pages. Labour-market outlook uses official or widely cited 2025-2026 sources: BLS projects 2024-2034 growth of 15% for software developers/QA/testers, 29% for information security analysts and 34% for data scientists; WEF's 2025 Future of Jobs report highlights AI, big data, networks and cybersecurity among fast-rising skill areas. Malaysia-specific judgement is inferred from regional digitalisation, cloud, fintech, cyber regulation and game/XR activity rather than guaranteed graduate outcomes.</p>
+      <p>
+        <a href="https://www.apu.edu.my/course/bachelor-information-technology">APU IT</a> |
+        <a href="https://www.apu.edu.my/course/bachelor-information-technology-cloud-engineering">APU Cloud</a> |
+        <a href="https://www.apu.edu.my/course/bsc-hons-in-computer-science">APU Computer Science</a> |
+        <a href="https://www.apu.edu.my/course/bsc-hons-in-software-engineering">APU Software Engineering</a> |
+        <a href="https://www.apu.edu.my/course/bsc-hons-in-computer-science-ai">APU AI</a> |
+        <a href="https://www.apu.edu.my/course/bsc-hons-in-computer-games-development">APU Game Development</a> |
+        <a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm">BLS Software</a> |
+        <a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm">BLS Cyber</a> |
+        <a href="https://www.bls.gov/ooh/math/data-scientists.htm">BLS Data Scientists</a> |
+        <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/">WEF Future of Jobs 2025</a>
+      </p>
+    </section>
+  </footer>
+
+  <script>
+    const programmes = [
+      {
+        name: "BSc (Hons) Information Technology",
+        url: "https://www.apu.edu.my/course/bachelor-information-technology",
+        area: "it-infra",
+        tags: ["teal:Broad IT", "amber:Safe but generic"],
+        interests: ["build", "infra", "business"],
+        math: "mid",
+        style: ["business", "hands"],
+        relevance: 6,
+        employability: 6,
+        risk: 5,
+        modules: ["Python", "networking", "databases", "ERP", "data centre infrastructure", "cloud infrastructure", "IoT/blockchain/big data options"],
+        roles: ["IT executive", "systems administrator", "application support", "junior cloud support", "business systems analyst"],
+        take: "Decent if you want maximum flexibility, weak if you want a sharp identity. The syllabus touches many things but risks making you a generalist unless you add cloud, networking, security or analytics proof on your own.",
+        redFlag: "Do not choose this because you are avoiding hard choices. Employers will ask what you can actually do.",
+        fit: "Students who want broad IT operations and are willing to specialise through projects."
+      },
+      {
+        name: "IT with Information System Security",
+        url: "https://www.apu.edu.my/course/bachelor-information-technology-information-system-security",
+        area: "cyber",
+        tags: ["rose:Cyber", "blue:Applied IT"],
+        interests: ["secure", "infra"],
+        math: "mid",
+        style: ["hands", "business"],
+        relevance: 8,
+        employability: 8,
+        risk: 4,
+        modules: ["network security", "ethical hacking", "incident response", "computer systems security", "penetration testing", "database security", "wireless and mobile security"],
+        roles: ["SOC analyst", "security analyst", "junior penetration tester", "GRC analyst", "network security associate"],
+        take: "A solid applied cyber route. Less theoretical than CS Cyber, but that is not a problem if you want analyst, SOC, admin-security or entry-level pentest work.",
+        redFlag: "Pentesting jobs are not handed out for taking a pentesting module. You need labs, CTFs, writeups and discipline.",
+        fit: "Students who like security but prefer practical IT systems over heavy CS theory."
+      },
+      {
+        name: "IT with Cloud Engineering",
+        url: "https://www.apu.edu.my/course/bachelor-information-technology-cloud-engineering",
+        area: "it-infra",
+        tags: ["blue:Cloud", "green:Strong practical"],
+        interests: ["infra", "build", "secure"],
+        math: "mid",
+        style: ["hands", "deep"],
+        relevance: 9,
+        employability: 8,
+        risk: 3,
+        modules: ["switching and routing", "data centre infrastructure", "edge computing", "enterprise networking automation", "cloud applications", "cloud architecture"],
+        roles: ["cloud engineer", "DevOps associate", "platform support engineer", "network engineer", "site reliability trainee"],
+        take: "One of the strongest practical choices in the IT family. The modules map cleanly to real infrastructure work, especially if you pair the degree with AWS/Azure, Linux, networking and automation projects.",
+        redFlag: "Cloud is not just clicking dashboards. If you hate command lines, logs and networking, this will feel dry.",
+        fit: "Students who enjoy systems, reliability, deployment, networks and keeping things running."
+      },
+      {
+        name: "IT with Internet of Things",
+        url: "https://www.apu.edu.my/course/bachelor-information-technology-internet-of-things",
+        area: "it-infra",
+        tags: ["teal:IoT", "amber:Niche"],
+        interests: ["infra", "build"],
+        math: "mid",
+        style: ["hands"],
+        relevance: 7,
+        employability: 6,
+        risk: 6,
+        modules: ["intro to IoT", "IoT connectivity", "developing IoT applications", "distributed systems", "edge computing", "HCI and usability"],
+        roles: ["IoT developer", "embedded systems associate", "solutions engineer", "edge computing technician", "smart systems analyst"],
+        take: "Good concept, narrower job market. The syllabus is relevant for smart devices and edge systems, but students need hardware projects, sensors and cloud integration to avoid becoming a generic app student with IoT vocabulary.",
+        redFlag: "Malaysia has IoT work, but it is not as broad as software, cloud or cyber hiring.",
+        fit: "Students who like hardware-software integration and are happy building physical prototypes."
+      },
+      {
+        name: "IT with Financial Technology",
+        url: "https://www.apu.edu.my/course/bachelor-information-technology-fintech",
+        area: "business",
+        tags: ["green:FinTech", "amber:Domain-dependent"],
+        interests: ["business", "build", "data"],
+        math: "mid",
+        style: ["business"],
+        relevance: 7,
+        employability: 7,
+        risk: 5,
+        modules: ["financial management", "financial technology", "blockchain development", "fintech risk management and regulations", "distributed systems", "cloud infrastructure"],
+        roles: ["fintech product analyst", "business analyst", "payments systems analyst", "risk technology associate", "junior backend developer in finance"],
+        take: "Useful if you genuinely care about finance, payments, risk and regulation. Not ideal if you only heard fintech pays well. The technical depth is lighter than SE/CS, so build coding and data skills aggressively.",
+        redFlag: "Blockchain modules age quickly. Do not make crypto your whole identity.",
+        fit: "Students who want tech roles in banking, insurance, payments or digital finance."
+      },
+      {
+        name: "IT with Business Information Systems",
+        url: "https://www.apu.edu.my/course/bachelor-information-technology-business-information-systems",
+        area: "business",
+        tags: ["green:Business tech", "amber:Less technical"],
+        interests: ["business"],
+        math: "low",
+        style: ["business"],
+        relevance: 6,
+        employability: 6,
+        risk: 5,
+        modules: ["ERP", "enterprise systems", "management information systems", "e-commerce XML", "information systems development trends", "cloud infrastructure"],
+        roles: ["business analyst", "ERP consultant", "systems analyst", "product support analyst", "digital transformation associate"],
+        take: "A sensible option for business-facing students, but it is not the strongest technical degree. You will compete well if you learn SQL, analytics, ERP configuration, requirements writing and stakeholder communication.",
+        redFlag: "If you want to be a software engineer, choose Software Engineering instead.",
+        fit: "Students who like translating business needs into systems more than writing complex code."
+      },
+      {
+        name: "IT with Sustainable Computing",
+        url: "https://www.apu.edu.my/course/bachelor-information-technology-sustainable-computing",
+        area: "business",
+        tags: ["green:Sustainability", "amber:Emerging"],
+        interests: ["business", "infra"],
+        math: "low",
+        style: ["business"],
+        relevance: 6,
+        employability: 5,
+        risk: 7,
+        modules: ["green computing", "sustainable technology policy", "renewable energy", "digital strategy and analytics", "sustainable leadership", "cloud infrastructure"],
+        roles: ["IT sustainability analyst", "ESG technology associate", "green IT consultant", "digital strategy analyst", "systems analyst"],
+        take: "Interesting and future-facing, but the job market is still forming. It is strongest when paired with cloud cost optimisation, data analytics, ESG reporting or enterprise systems.",
+        redFlag: "The title alone may confuse employers. Be ready to explain your practical technical value.",
+        fit: "Students who care about environmental impact and can tolerate a less defined career path."
+      },
+      {
+        name: "BSc (Hons) Computer Science",
+        url: "https://www.apu.edu.my/course/bsc-hons-in-computer-science",
+        area: "software",
+        tags: ["blue:Core CS", "green:Flexible"],
+        interests: ["build", "data", "secure"],
+        math: "high",
+        style: ["deep"],
+        relevance: 8,
+        employability: 8,
+        risk: 3,
+        modules: ["C programming", "data structures", "low-level techniques", "algorithmics", "advanced databases", "UX", "cloud/security/deep learning electives"],
+        roles: ["software developer", "systems engineer", "application engineer", "technical analyst", "data engineer trainee"],
+        take: "The best generalist degree if you can handle theory and self-direct your specialisation. It leaves doors open, but it will not spoon-feed one career path.",
+        redFlag: "If you hate algorithms, debugging and abstraction, CS will punish you quietly for three years.",
+        fit: "Students who want broad technical credibility and may specialise later."
+      },
+      {
+        name: "Computer Science with Data Analytics",
+        url: "https://www.apu.edu.my/course/bsc-hons-in-computer-science-data-analytics",
+        area: "data-ai",
+        tags: ["violet:Data", "green:High growth"],
+        interests: ["data", "build"],
+        math: "high",
+        style: ["deep", "business"],
+        relevance: 9,
+        employability: 9,
+        risk: 4,
+        modules: ["probability and statistical modelling", "data management", "data mining", "predictive modelling", "text analytics", "marketing analytics", "deep learning"],
+        roles: ["data analyst", "data scientist trainee", "BI developer", "analytics engineer", "machine learning associate"],
+        take: "Strong syllabus-market alignment. The brutal part: entry-level data jobs are crowded, and AI tools make shallow dashboard skills less valuable. You need statistics, SQL, Python, communication and projects with messy data.",
+        redFlag: "Do not choose this if you only like charts but dislike maths.",
+        fit: "Students who like evidence, patterns, modelling and explaining results to humans."
+      },
+      {
+        name: "Computer Science (Cyber Security)",
+        url: "https://www.apu.edu.my/course/bsc-hons-in-computer-science-cyber-security",
+        area: "cyber",
+        tags: ["rose:Cyber", "blue:CS depth"],
+        interests: ["secure", "build"],
+        math: "high",
+        style: ["deep", "hands"],
+        relevance: 9,
+        employability: 9,
+        risk: 4,
+        modules: ["CTF strategies", "switching and routing", "secure systems", "computing theory", "deep learning for intrusion detection", "VAPT", "DevSecOps"],
+        roles: ["security engineer trainee", "SOC analyst", "application security analyst", "threat analyst", "DevSecOps associate"],
+        take: "Probably the strongest cyber option for students who want technical depth. It has a better ceiling than applied IT security, but it asks for more maths, algorithms and engineering maturity.",
+        redFlag: "Cyber is not just hacking. Documentation, risk, boring logs and patient investigation are part of the job.",
+        fit: "Students who want security plus CS fundamentals, not just tool training."
+      },
+      {
+        name: "CS Cyber Security with Digital Forensics",
+        url: "https://www.apu.edu.my/course/bsc-hons-in-computer-science-digital-forensics",
+        area: "cyber",
+        tags: ["rose:Forensics", "amber:Specialist"],
+        interests: ["secure"],
+        math: "high",
+        style: ["hands", "deep"],
+        relevance: 8,
+        employability: 7,
+        risk: 5,
+        modules: ["advanced forensics methods", "ethical hacking", "forensic analysis and recovery", "legal and professional practice", "advanced cyber security", "intrusion detection"],
+        roles: ["digital forensics analyst", "incident response analyst", "e-discovery analyst", "SOC analyst", "cyber investigation associate"],
+        take: "Excellent if you are serious about evidence, chain of custody, incident response and investigation. Narrower than general cyber, so keep broader security skills alive.",
+        redFlag: "Forensics roles can be fewer and may require certifications, clearance-like trust, or experience.",
+        fit: "Students who like investigation, detail and legal/technical overlap."
+      },
+      {
+        name: "BSc (Hons) Software Engineering",
+        url: "https://www.apu.edu.my/course/bsc-hons-in-software-engineering",
+        area: "software",
+        tags: ["blue:Software", "green:Best default"],
+        interests: ["build"],
+        math: "mid",
+        style: ["deep", "hands"],
+        relevance: 9,
+        employability: 9,
+        risk: 3,
+        modules: ["requirements engineering", "software testing", "software architecture", "design methods", "DevOps", "design patterns", "quality engineering", "cloud applications"],
+        roles: ["software engineer", "QA automation engineer", "backend developer", "DevOps associate", "solutions developer"],
+        take: "The most employable default for students who want to build products. The syllabus has the right boring-but-valuable modules: requirements, testing, architecture, quality, DevOps and patterns.",
+        redFlag: "AI is compressing weak junior coding work. You need to become the person who understands systems, tests, users and maintainability.",
+        fit: "Students who want a clear route into software teams and can build real projects."
+      },
+      {
+        name: "Bachelor of Computer Science (Artificial Intelligence)",
+        url: "https://www.apu.edu.my/course/bsc-hons-in-computer-science-ai",
+        area: "data-ai",
+        tags: ["violet:AI", "green:High ceiling"],
+        interests: ["data", "build"],
+        math: "high",
+        style: ["deep"],
+        relevance: 9,
+        employability: 8,
+        risk: 5,
+        modules: ["AI methods", "programming for data analysis", "computer vision", "text analytics", "further AI", "optimisation and deep learning", "advanced databases"],
+        roles: ["AI engineer trainee", "ML engineer associate", "computer vision developer", "data scientist trainee", "automation developer"],
+        take: "High upside, high competition. The syllabus is relevant, but AI hiring increasingly expects strong maths, engineering, data handling and proof that you can build beyond tutorials.",
+        redFlag: "Do not pick AI because it is fashionable. Pick it if you are ready for linear algebra, statistics, models, experiments and fast-moving tools.",
+        fit: "Students who enjoy maths-heavy problem solving and can build model-based applications."
+      },
+      {
+        name: "Interactive Media and Immersive Technology",
+        url: "https://www.apu.edu.my/course/bsc-interactive-media-immersive-technology",
+        area: "creative",
+        tags: ["amber:Creative tech", "rose:Portfolio risk"],
+        interests: ["creative", "build"],
+        math: "low",
+        style: ["portfolio"],
+        relevance: 6,
+        employability: 5,
+        risk: 8,
+        modules: ["VRAR and metaverse", "web design", "audio visual technology", "3D applications", "animation", "digital audio/video", "HCI", "UX"],
+        roles: ["multimedia developer", "3D generalist", "interactive media designer", "UX assistant", "web multimedia developer"],
+        take: "Good for creative technologists, weak as a pure employment safety play. The syllabus covers useful media production, but jobs will judge your reel, portfolio and taste more than your transcript.",
+        redFlag: "If you do not create constantly outside assignments, this degree becomes expensive ambiguity.",
+        fit: "Students who are visual, self-driven and comfortable proving skill through portfolio work."
+      },
+      {
+        name: "Interactive Media and Immersive Technology with VR/AR",
+        url: "https://www.apu.edu.my/course/bsc-interactive-media-immersive-technology-vr-ar",
+        area: "creative",
+        tags: ["violet:XR", "rose:Niche"],
+        interests: ["creative", "build"],
+        math: "mid",
+        style: ["portfolio", "hands"],
+        relevance: 7,
+        employability: 5,
+        risk: 8,
+        modules: ["VRAR design principles", "advanced VR technology", "simulation and visualisation", "stereoscopic vision", "3D modelling", "UX", "HCI"],
+        roles: ["XR developer", "VR/AR designer", "simulation developer", "technical artist", "interactive experience developer"],
+        take: "More focused than general immersive media and helped by APU's XR facilities, but the market is still niche. Great if you build serious demos, risky if you wait for classes to make you employable.",
+        redFlag: "The metaverse hype cycle is not a career plan. Anchor yourself in Unity/Unreal, 3D pipelines, UX and deployment.",
+        fit: "Students who want XR seriously and can produce demoable work."
+      },
+      {
+        name: "Bachelor in Game Development",
+        url: "https://www.apu.edu.my/course/bsc-hons-in-computer-games-development",
+        area: "creative",
+        tags: ["amber:Games", "rose:Portfolio first"],
+        interests: ["creative", "build"],
+        math: "mid",
+        style: ["portfolio", "hands"],
+        relevance: 8,
+        employability: 6,
+        risk: 8,
+        modules: ["game design", "game technology", "C++", "maths for games", "game engines", "rendering", "game art", "team projects", "AI for games"],
+        roles: ["game programmer", "game artist", "technical artist", "level designer", "QA game tester", "game producer assistant"],
+        take: "This is the rare creative degree with a fairly concrete syllabus. Still, games hiring is brutal: long hours, portfolio tests and fewer junior seats. The tech track is safer than the art track if you want fallback options.",
+        redFlag: "Liking games is not enough. You must like making games when it is tedious.",
+        fit: "Students who already build, mod, draw, prototype or analyse games deeply."
+      }
+    ];
+
+    const state = { interest: "build", math: "high", style: "deep" };
+
+    function scoreProgramme(p) {
+      let score = 0;
+      if (p.interests.includes(state.interest)) score += 42;
+      if (p.math === state.math) score += 20;
+      if ((state.math === "high" && p.math === "mid") || (state.math === "mid" && p.math !== "high")) score += 10;
+      if (p.style.includes(state.style)) score += 24;
+      score += p.employability * 1.4;
+      score += p.relevance;
+      score -= p.risk * 0.8;
+      return Math.max(12, Math.min(100, Math.round(score)));
+    }
+
+    function renderRecommendations() {
+      const ranked = [...programmes].map(p => ({...p, match: scoreProgramme(p)})).sort((a, b) => b.match - a.match).slice(0, 4);
+      document.getElementById("recommendations").innerHTML = ranked.map((p, index) => `
+        <article class="match-card">
+          <div class="mini-title">${index === 0 ? "Best match" : "Also consider"}</div>
+          <h3>${p.name}</h3>
+          <div class="match-score" aria-label="Match score"><i style="--w:${p.match}%"></i></div>
+          <p class="meta">${p.match}% fit based on your interests</p>
+          <p>${p.fit}</p>
+          <a class="card-link" href="${p.url}" target="_blank" rel="noreferrer">Open APU page</a>
+        </article>
+      `).join("");
+    }
+
+    function renderProgrammes() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const area = document.getElementById("areaFilter").value;
+      const sort = document.getElementById("sortBy").value;
+      let list = programmes.filter(p => {
+        const haystack = [p.name, p.area, p.take, p.redFlag, p.fit, ...p.modules, ...p.roles].join(" ").toLowerCase();
+        return (area === "all" || p.area === area) && (!q || haystack.includes(q));
+      });
+
+      list.sort((a, b) => {
+        if (sort === "name") return a.name.localeCompare(b.name);
+        if (sort === "relevance") return b.relevance - a.relevance;
+        if (sort === "risk") return a.risk - b.risk;
+        return b.employability - a.employability;
+      });
+
+      document.getElementById("programGrid").innerHTML = list.map(p => `
+        <article class="program-card">
+          <div class="card-top">
+            <div class="badges">${p.tags.map(t => {
+              const [color, text] = t.split(":");
+              return `<span class="badge ${color}">${text}</span>`;
+            }).join("")}</div>
+            <h3>${p.name}</h3>
+            <div class="meta">Best for: ${p.fit}</div>
+          </div>
+          <div class="verdict">
+            <div class="metric"><b>Employability</b><strong>${p.employability}/10</strong></div>
+            <div class="metric"><b>Syllabus relevance</b><strong>${p.relevance}/10</strong></div>
+            <div class="metric"><b>Risk level</b><strong>${p.risk}/10</strong></div>
+          </div>
+          <div class="card-body">
+            <div class="take"><strong>Brutal honest take:</strong> ${p.take}</div>
+            <div><div class="mini-title">Red flag</div>${p.redFlag}</div>
+            <div><div class="mini-title">Relevant modules</div><ul>${p.modules.slice(0, 7).map(m => `<li>${m}</li>`).join("")}</ul></div>
+            <div><div class="mini-title">Likely job roles</div><div class="roles">${p.roles.map(r => `<span class="role">${r}</span>`).join("")}</div></div>
+            <a class="card-link" href="${p.url}" target="_blank" rel="noreferrer">View official programme</a>
+          </div>
+        </article>
+      `).join("") || `<div class="panel panel-pad">No programmes match that filter.</div>`;
+    }
+
+    document.querySelectorAll(".question").forEach(question => {
+      question.addEventListener("click", event => {
+        const button = event.target.closest(".chip");
+        if (!button) return;
+        question.querySelectorAll(".chip").forEach(chip => chip.classList.remove("active"));
+        button.classList.add("active");
+        state[question.dataset.q] = button.dataset.value;
+        renderRecommendations();
+      });
+    });
+
+    ["search", "areaFilter", "sortBy"].forEach(id => {
+      document.getElementById(id).addEventListener("input", renderProgrammes);
+    });
+
+    renderRecommendations();
+    renderProgrammes();
+  </script>
+</body>
+</html>
